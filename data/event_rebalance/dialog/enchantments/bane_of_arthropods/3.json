@@ -125,7 +125,7 @@
         },
         {
             "label": {
-                "translate": "enchantment.event.fowling",
+                "translate": "enchantment.minecraft.impaling",
                 "extra": [
                     " ",
                     {
@@ -135,7 +135,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/fowling/3"
+                "dialog": "event_rebalance:enchantments/impaling/3"
             },
             "width": 100
         },

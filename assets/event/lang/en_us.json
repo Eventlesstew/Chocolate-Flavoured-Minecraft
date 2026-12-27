@@ -774,6 +774,16 @@
     "dialog.enchant.dashing.supported":"Swords, Daggers and Spears",
     "dialog.enchant.dashing.conflicts":"Lunge",
     
+    "dialog.enchant.sharpness.description.1": "§e+0.5§r Damage. Does not have ",
+    "dialog.enchant.sharpness.description.2": "§e+0.625§r Damage. Does not have ",
+    "dialog.enchant.sharpness.description.3": "§e+0.75§r Damage. Does not have ",
+    "dialog.enchant.sharpness.description.4": "§e+0.875§r Damage. Does not have ",
+    "dialog.enchant.sharpness.description.5": "§e+1§r Damage. Does not have ",
+    "dialog.enchant.sharpness.description.category": "§eBoost Delay§r",
+    "dialog.enchant.sharpness.tooltip":"§eBoost Delay:§r Damage Enchantments have a 0.5s cooldown between hits when used with Daggers",
+    "dialog.enchant.sharpness.supported":"Daggers",
+    "dialog.enchant.sharpness.conflicts":"#Damage",
+
     "enchantment.event.squeeze":"Squeeze",
     "dialog.enchant.squeeze.description.1": "§e+0.5§r Damage for every hit target in one sweep attack",
     "dialog.enchant.squeeze.description.2": "§e+0.75§r Damage for every hit target in one sweep attack",

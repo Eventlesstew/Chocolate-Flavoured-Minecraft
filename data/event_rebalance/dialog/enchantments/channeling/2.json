@@ -77,7 +77,7 @@
     "actions": [
         {
             "label": {
-                "translate": "enchantment.event.brutality",
+                "translate": "enchantment.minecraft.quick_charge",
                 "extra": [
                     " ",
                     {
@@ -87,7 +87,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/brutality/2"
+                "dialog": "event_rebalance:enchantments/quick_charge/2"
             },
             "width": 100
         },
@@ -109,17 +109,11 @@
         },
         {
             "label": {
-                "translate": "enchantment.minecraft.density",
-                "extra": [
-                    " ",
-                    {
-                        "translate": "enchantment.level.2"
-                    }
-                ]
+                "translate": "enchantment.minecraft.fire_aspect"
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/density/2"
+                "dialog": "event_rebalance:enchantments/fire_aspect/1"
             },
             "width": 100
         },

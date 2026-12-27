@@ -103,7 +103,7 @@
         },
         {
             "label": {
-                "translate": "enchantment.event.dynamo",
+                "translate": "enchantment.minecraft.density",
                 "extra": [
                     " ",
                     {
@@ -113,7 +113,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/dynamo/5"
+                "dialog": "event_rebalance:enchantments/density/5"
             },
             "width": 100
         },

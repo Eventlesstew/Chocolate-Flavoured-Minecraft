@@ -77,7 +77,7 @@
     "actions": [
         {
             "label": {
-                "translate": "enchantment.minecraft.impaling",
+                "translate": "enchantment.minecraft.power",
                 "extra": [
                     " ",
                     {
@@ -87,7 +87,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/impaling/4"
+                "dialog": "event_rebalance:enchantments/power/4"
             },
             "width": 100
         },
@@ -109,17 +109,17 @@
         },
         {
             "label": {
-                "translate": "enchantment.minecraft.quick_charge",
+                "translate": "enchantment.event.valor",
                 "extra": [
                     " ",
                     {
-                        "translate": "enchantment.level.3"
+                        "translate": "enchantment.level.4"
                     }
                 ]
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/quick_charge/3"
+                "dialog": "event_rebalance:enchantments/valor/4"
             },
             "width": 100
         },

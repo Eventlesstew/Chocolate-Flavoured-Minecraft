@@ -10,7 +10,8 @@ dialog_template_path = "project files/scripts/enchantment_dialog_template.json"
 enchant_list = []
 
 prot_enchants = ["protection", "barrier", "lightweight", "regrow"]
-situational_damage_enchants = ["smite", "bane_of_arthropods"]
+enchants_hover = ["bane_of_arthropods"]
+enchants_hover_end = ["smite", "sharpness"]
 dialog_template = {}
 list_template = {}
 exclusive_categories = ["durability", "damage", "armor"]
@@ -118,7 +119,7 @@ for enchant_n, enchant in enumerate(enchant_list):
                 },
                 "width": 3 * BUTTON_WIDTH,
             }
-        elif enchant in situational_damage_enchants:
+        elif enchant in enchants_hover or enchant in enchants_hover_end:
             enchant_dialog["body"][1]["contents"]["extra"] = [
                 " ",
                 {
@@ -130,13 +131,16 @@ for enchant_n, enchant in enumerate(enchant_list):
                         },
                     },
                 },
-                " ",
-                {
-                    "translate": "dialog.enchant."
-                    + enchant
-                    + ".description.category_post",
-                },
             ]
+            if enchant in enchants_hover:
+                enchant_dialog["body"][1]["contents"]["extra"].append(" ")
+                enchant_dialog["body"][1]["contents"]["extra"].append(
+                    {
+                        "translate": "dialog.enchant."
+                        + enchant
+                        + ".description.category_post",
+                    }
+                )
         elif enchant in prot_enchants:
             enchant_dialog["body"].append(
                 {

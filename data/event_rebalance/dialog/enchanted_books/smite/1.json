@@ -48,10 +48,6 @@
                                 "translate": "dialog.enchant.smite.tooltip"
                             }
                         }
-                    },
-                    " ",
-                    {
-                        "translate": "dialog.enchant.smite.description.category_post"
                     }
                 ]
             },

@@ -77,7 +77,7 @@
     "actions": [
         {
             "label": {
-                "translate": "enchantment.minecraft.quick_charge",
+                "translate": "enchantment.event.frenzy",
                 "extra": [
                     " ",
                     {
@@ -87,7 +87,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/quick_charge/3"
+                "dialog": "event_rebalance:enchantments/frenzy/3"
             },
             "width": 100
         },

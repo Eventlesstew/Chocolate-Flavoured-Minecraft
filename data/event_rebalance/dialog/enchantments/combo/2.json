@@ -109,7 +109,7 @@
         },
         {
             "label": {
-                "translate": "enchantment.event.puncture",
+                "translate": "enchantment.event.brutality",
                 "extra": [
                     " ",
                     {
@@ -119,7 +119,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/puncture/2"
+                "dialog": "event_rebalance:enchantments/brutality/2"
             },
             "width": 100
         },

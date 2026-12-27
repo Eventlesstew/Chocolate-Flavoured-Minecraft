@@ -77,7 +77,7 @@
     "actions": [
         {
             "label": {
-                "translate": "enchantment.minecraft.bane_of_arthropods",
+                "translate": "enchantment.minecraft.density",
                 "extra": [
                     " ",
                     {
@@ -87,7 +87,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/bane_of_arthropods/5"
+                "dialog": "event_rebalance:enchantments/density/5"
             },
             "width": 100
         },
@@ -103,17 +103,17 @@
         },
         {
             "label": {
-                "translate": "enchantment.minecraft.impaling",
+                "translate": "enchantment.minecraft.quick_charge",
                 "extra": [
                     " ",
                     {
-                        "translate": "enchantment.level.5"
+                        "translate": "enchantment.level.3"
                     }
                 ]
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/impaling/5"
+                "dialog": "event_rebalance:enchantments/quick_charge/3"
             },
             "width": 100
         },

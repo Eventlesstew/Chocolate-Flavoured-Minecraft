@@ -97,7 +97,7 @@
         },
         {
             "label": {
-                "translate": "enchantment.minecraft.smite",
+                "translate": "enchantment.event.frenzy",
                 "extra": [
                     " ",
                     {
@@ -107,7 +107,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/smite/5"
+                "dialog": "event_rebalance:enchantments/frenzy/5"
             },
             "width": 100
         },

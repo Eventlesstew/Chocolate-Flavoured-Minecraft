@@ -77,7 +77,7 @@
     "actions": [
         {
             "label": {
-                "translate": "enchantment.event.fowling",
+                "translate": "enchantment.minecraft.bane_of_arthropods",
                 "extra": [
                     " ",
                     {
@@ -87,7 +87,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/fowling/5"
+                "dialog": "event_rebalance:enchantments/bane_of_arthropods/5"
             },
             "width": 100
         },
@@ -103,7 +103,7 @@
         },
         {
             "label": {
-                "translate": "enchantment.event.frenzy",
+                "translate": "enchantment.minecraft.sharpness",
                 "extra": [
                     " ",
                     {
@@ -113,7 +113,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/frenzy/5"
+                "dialog": "event_rebalance:enchantments/sharpness/5"
             },
             "width": 100
         },

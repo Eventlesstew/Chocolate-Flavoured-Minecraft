@@ -77,7 +77,7 @@
     "actions": [
         {
             "label": {
-                "translate": "enchantment.minecraft.channeling",
+                "translate": "enchantment.event.squeeze",
                 "extra": [
                     " ",
                     {
@@ -87,7 +87,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/channeling/2"
+                "dialog": "event_rebalance:enchantments/squeeze/2"
             },
             "width": 100
         },
@@ -109,11 +109,17 @@
         },
         {
             "label": {
-                "translate": "enchantment.minecraft.fire_aspect"
+                "translate": "enchantment.event.fowling",
+                "extra": [
+                    " ",
+                    {
+                        "translate": "enchantment.level.2"
+                    }
+                ]
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/fire_aspect/1"
+                "dialog": "event_rebalance:enchantments/fowling/2"
             },
             "width": 100
         },

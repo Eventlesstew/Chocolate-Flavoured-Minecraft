@@ -91,7 +91,7 @@
     "actions": [
         {
             "label": {
-                "translate": "enchantment.event.squeeze",
+                "translate": "enchantment.event.brutality",
                 "extra": [
                     " ",
                     {
@@ -101,7 +101,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/squeeze/3"
+                "dialog": "event_rebalance:enchantments/brutality/3"
             },
             "width": 100
         },
@@ -123,7 +123,7 @@
         },
         {
             "label": {
-                "translate": "enchantment.event.brutality",
+                "translate": "enchantment.minecraft.smite",
                 "extra": [
                     " ",
                     {
@@ -133,7 +133,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/brutality/3"
+                "dialog": "event_rebalance:enchantments/smite/3"
             },
             "width": 100
         },

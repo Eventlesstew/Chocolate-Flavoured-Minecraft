@@ -51,6 +51,38 @@
 				]
 			}
 		},
+		"sharpness": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"predicates": {
+							"enchantments": [
+								{
+									"enchantments": "sharpness"
+								}
+							]
+						}
+					}
+				]
+			}
+		},
+		"sharpness_book": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"predicates": {
+							"stored_enchantments": [
+								{
+									"enchantments": "sharpness"
+								}
+							]
+						}
+					}
+				]
+			}
+		},
 		"bane_of_arthropods": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
@@ -2489,6 +2521,10 @@
 		[
 			"efficiency",
 			"efficiency_book"
+		],
+		[
+			"sharpness",
+			"sharpness_book"
 		],
 		[
 			"auto_repair",
