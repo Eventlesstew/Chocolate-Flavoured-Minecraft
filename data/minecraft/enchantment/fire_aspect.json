@@ -38,13 +38,11 @@
           "type": "all_of",
           "terms": [
             {
-              "type": "minecraft:entity_properties",
-              "entity": "attacker",
+              "type": "entity_properties",
+              "entity": "this",
               "predicate": {
-                "minecraft:entity_tags": {
-                  "all_of": [
-                    "event_rebalance.fire_aspect"
-                  ]
+                "flags": {
+                  "is_on_fire": true
                 }
               }
             },
@@ -74,13 +72,11 @@
           "type": "all_of",
           "terms": [
             {
-              "type": "minecraft:entity_properties",
-              "entity": "attacker",
+              "type": "entity_properties",
+              "entity": "this",
               "predicate": {
-                "minecraft:entity_tags": {
-                  "all_of": [
-                    "event_rebalance.fire_aspect"
-                  ]
+                "flags": {
+                  "is_on_fire": true
                 }
               }
             },
@@ -116,20 +112,18 @@
             "volume": 1,
             "type": "play_sound",
             "sound": {
-              "sound_id": "enchant.smite"
+              "sound_id": "enchant.fire_aspect"
             }
         },
         "requirements": {
           "type": "all_of",
           "terms": [
             {
-              "type": "minecraft:entity_properties",
-              "entity": "attacker",
+              "type": "entity_properties",
+              "entity": "this",
               "predicate": {
-                "minecraft:entity_tags": {
-                  "all_of": [
-                    "event_rebalance.fire_aspect"
-                  ]
+                "flags": {
+                  "is_on_fire": true
                 }
               }
             },
