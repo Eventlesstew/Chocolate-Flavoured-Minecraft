@@ -301,7 +301,7 @@
             {"name":"event:enchant/fire_aspect/hit_2"},
             {"name":"event:enchant/fire_aspect/hit_3"}
         ],
-        "subtitle": "subtitles.enchant.flame.ignite"
+        "subtitle": "subtitles.enchant.fire_aspect.attack"
     },
     "enchant.magnetic":{"sounds":[ 
         {"name":"event:enchant/magnetic/magnetic1"},

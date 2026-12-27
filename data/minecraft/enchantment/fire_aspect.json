@@ -39,7 +39,7 @@
           "terms": [
             {
               "type": "entity_properties",
-              "entity": "this",
+              "entity": "attacker",
               "predicate": {
                 "flags": {
                   "is_on_fire": true
@@ -73,7 +73,7 @@
           "terms": [
             {
               "type": "entity_properties",
-              "entity": "this",
+              "entity": "attacker",
               "predicate": {
                 "flags": {
                   "is_on_fire": true
@@ -120,7 +120,7 @@
           "terms": [
             {
               "type": "entity_properties",
-              "entity": "this",
+              "entity": "attacker",
               "predicate": {
                 "flags": {
                   "is_on_fire": true
