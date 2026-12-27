@@ -14,6 +14,7 @@
         "event_rebalance:bookworm_bait",
         "event_rebalance:hot_rod",
 
+        "sharpness",
         "power",
         "smite",
         "event_rebalance:fowling",
@@ -40,6 +41,7 @@
         "event_rebalance:rebound",
         "wind_burst",
 
+        "flame",
         "fire_aspect",
 
         "protection",

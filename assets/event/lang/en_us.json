@@ -304,7 +304,7 @@
     "dialog.enchantment.exclusive": "§cExclusive With:§r",
     "dialog.enchant.full_armor": "On §eFull Armor§r or §eAnimal Armor§r:",
 
-    "dialog.enchant.conflict_category.damage":"§cDamage Enchantments:§r Power, Frenzy, Puncture, Valor, Combo, Brutality, Dynamo, Density, Quick Charge, Smite, Bane of Arthropods, Fowling, Impaling, Channeling",
+    "dialog.enchant.conflict_category.damage":"§cDamage Enchantments:§r Power, Frenzy, Puncture, Valor, Combo, Brutality, Dynamo, Density, Quick Charge, Sharpness, Smite, Bane of Arthropods, Fowling, Fire Aspect, Impaling, Channeling",
     "dialog.enchant.conflict_category.armor":"§cDefensive Enchantments:§r Protection, Lightweight, Regrow, Barrier, Feather Falling, Galloping",
     "dialog.enchant.conflict_category.durability":"§cDurability Enchantments:§r Unbreaking, Mending, Auto-Repair, Crystallization, Eternity, Conserve, Infinity",
     
@@ -383,13 +383,13 @@
     "dialog.enchant.dynamo.supported":"Axes, Hammers, Spears and Mace",
     "dialog.enchant.dynamo.conflicts":"#Damage",
 
-    "dialog.enchant.bane_of_arthropods.description.1": "§e+4§r Damage against",
-    "dialog.enchant.bane_of_arthropods.description.2": "§e+6§r Damage against",
-    "dialog.enchant.bane_of_arthropods.description.3": "§e+8§r Damage against",
-    "dialog.enchant.bane_of_arthropods.description.4": "§e+10§r Damage against",
-    "dialog.enchant.bane_of_arthropods.description.5": "§e+12§r Damage against",
+    "dialog.enchant.bane_of_arthropods.description.1": "§e+4§r Damage against ",
+    "dialog.enchant.bane_of_arthropods.description.2": "§e+6§r Damage against ",
+    "dialog.enchant.bane_of_arthropods.description.3": "§e+8§r Damage against ",
+    "dialog.enchant.bane_of_arthropods.description.4": "§e+10§r Damage against ",
+    "dialog.enchant.bane_of_arthropods.description.5": "§e+12§r Damage against ",
     "dialog.enchant.bane_of_arthropods.description.category": "§eArthropod Mobs,§r",
-    "dialog.enchant.bane_of_arthropods.description.category_post": "then to all mobs 5 seconds after killing one",
+    "dialog.enchant.bane_of_arthropods.description.category_post": " then to all mobs 5 seconds after killing one",
     "dialog.enchant.bane_of_arthropods.tooltip":"§eArthropod Mobs:§r Spider, Cave Spider, Silverfish, Endermite, Bee, Slime and Magma Cube",
     "dialog.enchant.bane_of_arthropods.supported":"Any Weapon",
     "dialog.enchant.bane_of_arthropods.conflicts":"#Damage",
@@ -504,9 +504,17 @@
     "dialog.enchant.felling.description.5": "§e+20§r Block Range when looking up or down",
     "dialog.enchant.felling.supported":"Mining Tools",
     "dialog.enchant.felling.conflicts":"Efficiency, Focusing",
-
-    "dialog.enchant.fire_aspect.description.1": "Attacks ignite mobs for §e5§r seconds",
+    
+    "dialog.enchant.fire_aspect.description.1": "§e+2§r Damage 3s after taking fire damage",
+    "dialog.enchant.fire_aspect.description.2": "§e+3.5§r Damage 3s after taking fire damage",
+    "dialog.enchant.fire_aspect.description.3": "§e+5§r Damage 3s after taking fire damage",
+    "dialog.enchant.fire_aspect.description.4": "§e+6.5§r Damage 3s after taking fire damage",
+    "dialog.enchant.fire_aspect.description.5": "§e+8§r Damage 3s after taking fire damage",
     "dialog.enchant.fire_aspect.supported":"Weapons",
+    "dialog.enchant.fire_aspect.conflicts":"#Damage",
+
+    "dialog.enchant.flame.description.1": "Attacks ignite mobs for §e5§r seconds",
+    "dialog.enchant.flame.supported":"Weapons",
 
     "enchantment.event.focusing": "Focusing",
     "dialog.enchant.focusing.description.1": "§e+10§r Mining Speed and §e+1§r Block Range when standing still",
@@ -739,11 +747,11 @@
     "dialog.enchant.riptide.supported":"Tridents",
     "dialog.enchant.riptide.conflicts":"Loyalty",
 
-    "dialog.enchant.smite.description.1": "§e+2§r Damage against",
-    "dialog.enchant.smite.description.2": "§e+3.5§r Damage against",
-    "dialog.enchant.smite.description.3": "§e+5§r Damage against",
-    "dialog.enchant.smite.description.4": "§e+6.5§r Damage against",
-    "dialog.enchant.smite.description.5": "§e+8§r Damage against",
+    "dialog.enchant.smite.description.1": "§e+2§r Damage against ",
+    "dialog.enchant.smite.description.2": "§e+3.5§r Damage against ",
+    "dialog.enchant.smite.description.3": "§e+5§r Damage against ",
+    "dialog.enchant.smite.description.4": "§e+6.5§r Damage against ",
+    "dialog.enchant.smite.description.5": "§e+8§r Damage against ",
     "dialog.enchant.smite.description.category": "§eUndead Mobs§r",
     "dialog.enchant.smite.description.category_post": "",
     "dialog.enchant.smite.supported":"Any Weapon or Wolf Armor",
@@ -991,7 +999,7 @@
     "death.attack.wither.player": "%1$s decayed while fighting %2$s",
     "death.attack.magnet": "%1$s somehow managed to die to a magnet.",
 
-    "dialog.action.title": "Datapack Options",
+    "dialog.action.title": "Help",
     "dialog.action.update_items": "Update Items",
 
     "advancements.story.root.title": "Progression",

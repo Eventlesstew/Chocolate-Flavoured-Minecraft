@@ -21,6 +21,7 @@
     "event_rebalance:fowling",
     "minecraft:quick_charge",
     "density",
+    "fire_aspect",
     "event_rebalance:squeeze",
 
     "sweeping_edge",
@@ -36,7 +37,7 @@
     "event_rebalance:feasting",
     "event_rebalance:echo",
 
-    "fire_aspect",
+    "flame",
 
     "knockback",
     "punch",

@@ -1,0 +1,17 @@
+{
+    "type": "crafting_shapeless",
+    "group": "enchanting_book_flame",
+    "ingredients": [
+        "book",
+        "#event_rebalance:custom_item/lode",
+        "#event_rebalance:custom_item/scroll/flame"
+    ],
+    "result": {
+        "id": "enchanted_book",
+        "components": {
+            "stored_enchantments": {
+                "flame": 1
+            }
+        }
+    }
+}

@@ -5,7 +5,7 @@
       "conditions": {
         "items": [
           {
-            "items": "#event_rebalance:custom_item/scroll/fire_aspect"
+            "items": "#event_rebalance:custom_item/scroll/flame"
           }
         ]
       },
@@ -32,8 +32,8 @@
   ],
   "rewards": {
     "recipes": [
-        "event_rebalance:enchanted_books/fire_aspect/1",
-        "event_rebalance:enchanted_books/fire_aspect/scroll"
+        "event_rebalance:enchanted_books/flame/1",
+        "event_rebalance:enchanted_books/flame/scroll"
     ]
   }
 }

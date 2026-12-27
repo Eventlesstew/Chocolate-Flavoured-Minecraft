@@ -4,47 +4,163 @@
     "translate": "enchantment.minecraft.fire_aspect"
   },
   "effects": {
-    "minecraft:post_attack": [
+    "tick": [
       {
-        "affected": "victim",
         "effect": {
-          "type": "minecraft:ignite",
-          "duration": {
-            "type": "minecraft:linear",
-            "base": 5.0,
-            "per_level_above_first": 0.0
-          }
+          "type": "run_function",
+          "function": "event_rebalance:enchantments/flat_damage/remove"
         },
-        "enchanted": "attacker",
         "requirements": {
-          "type": "minecraft:damage_source_properties",
-          "predicate": {
-            "is_direct": true
-          }
+          "type": "all_of",
+          "terms": [
+            {
+              "type": "entity_properties",
+              "entity": "this",
+              "predicate": {
+                "nbt": "{Tags:['balance.flat_damage_enchantment_cooldown']}"
+              }
+            }
+          ]
         }
       }
     ],
-    "minecraft:projectile_spawned": [
+    "minecraft:damage": [
       {
         "effect": {
-          "type": "minecraft:ignite",
-          "duration": 100.0
+          "type": "minecraft:add",
+          "value": {
+            "type": "minecraft:linear",
+            "base": 2,
+            "per_level_above_first": 1.5
+          }
+        },
+        "requirements": {
+          "type": "all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "attacker",
+              "predicate": {
+                "minecraft:entity_tags": {
+                  "all_of": [
+                    "event_rebalance.fire_aspect"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "inverted",
+              "term": {
+                "type": "entity_properties",
+                "entity": "attacker",
+                "predicate": {
+                  "nbt": "{Tags:['balance.flat_damage_enchantment_cooldown']}"
+                }
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "post_attack": [
+      {
+        "enchanted": "attacker",
+        "affected": "attacker",
+        "effect": {
+          "type": "run_function",
+          "function": "event_rebalance:enchantments/flat_damage/cooldown"
+        },
+        "requirements": {
+          "type": "all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "attacker",
+              "predicate": {
+                "minecraft:entity_tags": {
+                  "all_of": [
+                    "event_rebalance.fire_aspect"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "entity_properties",
+              "entity": "attacker",
+              "predicate": {
+                "equipment": {
+                  "mainhand": {
+                    "items": "#minecraft:daggers"
+                  }
+                }
+              }
+            },
+            {
+              "type": "inverted",
+              "term": {
+                "type": "entity_properties",
+                "entity": "attacker",
+                "predicate": {
+                  "nbt": "{Tags:['balance.flat_damage_enchantment_cooldown']}"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "enchanted": "attacker",
+        "affected": "victim",
+        "effect": {
+            "pitch": 1,
+            "volume": 1,
+            "type": "play_sound",
+            "sound": {
+              "sound_id": "enchant.smite"
+            }
+        },
+        "requirements": {
+          "type": "all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "attacker",
+              "predicate": {
+                "minecraft:entity_tags": {
+                  "all_of": [
+                    "event_rebalance.fire_aspect"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "inverted",
+              "term": {
+                "type": "entity_properties",
+                "entity": "attacker",
+                "predicate": {
+                  "nbt": "{Tags:['balance.flat_damage_enchantment_cooldown']}"
+                }
+              }
+            }
+          ]
         }
       }
     ]
   },
+  "exclusive_set": "#minecraft:exclusive_set/damage",
   "max_cost": {
-    "base": 60,
-    "per_level_above_first": 20
+    "base": 12,
+    "per_level_above_first": 12
   },
-  "max_level": 1,
   "min_cost": {
-    "base": 10,
-    "per_level_above_first": 20
+    "base": 0,
+    "per_level_above_first": 12
   },
+  "weight": 10,
+  "max_level": 5,
+  "supported_items": "#event_rebalance:enchantable/any_weapon_or_wolf",
   "slots": [
     "mainhand"
-  ],
-  "supported_items": "#event_rebalance:enchantable/any_weapon",
-  "weight": 2
+  ]
 }

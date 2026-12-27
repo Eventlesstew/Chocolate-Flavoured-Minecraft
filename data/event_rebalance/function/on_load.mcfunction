@@ -21,6 +21,7 @@ scoreboard objectives add on_a_rail.start.dist dummy
 scoreboard objectives add event.reset_items trigger
 scoreboard objectives add balance.squeeze_active dummy
 scoreboard objectives add event_rebalance.bane_of_arthropods dummy
+scoreboard objectives add event_rebalance.fire_aspect dummy
 scoreboard objectives add event_rebalance.enchanted_book_use_time dummy
 
 # Set values
@@ -43,6 +44,7 @@ scoreboard players set 10 static 10
 scoreboard players set 20 static 20
 scoreboard players set 60 static 60
 scoreboard players set 64 static 64
+scoreboard players set 100 static 100
 scoreboard players set 225 static 225
 scoreboard players set 500 static 500
 scoreboard players set 675 static 675

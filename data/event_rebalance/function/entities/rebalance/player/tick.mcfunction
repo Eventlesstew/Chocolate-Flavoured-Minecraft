@@ -8,6 +8,7 @@ execute if entity @a[advancements={event_rebalance:construction/on_a_rail=false}
 
 function event_rebalance:items/enchanted_book/tick
 function event_rebalance:enchantments/bane_of_arthropods/tick
+function event_rebalance:enchantments/fire_aspect/tick
 
 execute unless score @s event.reset_items = 0 static as @a run function event_rebalance:reset_items
 

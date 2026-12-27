@@ -1,16 +1,17 @@
 {
     "type": "crafting_shapeless",
-    "group": "enchanting_book_fire_aspect",
+    "group": "enchanting_book_sharpness",
     "ingredients": [
         "book",
         "#event_rebalance:custom_item/lode",
-        "#event_rebalance:custom_item/scroll/fire_aspect"
+        "flint",
+        "flint"
     ],
     "result": {
         "id": "enchanted_book",
         "components": {
             "stored_enchantments": {
-                "fire_aspect": 1
+                "sharpness": 2
             }
         }
     }

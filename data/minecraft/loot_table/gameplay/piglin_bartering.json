@@ -5,7 +5,7 @@
       "entries": [
         {
             "type": "tag",
-            "items": "#event_rebalance:custom_item/scroll/fire_aspect",
+            "items": "#event_rebalance:custom_item/scroll/flame",
             "expand": false,
             "weight": 5,
             "modifier": [
@@ -18,7 +18,7 @@
             "event_rebalance:tiered/sword/iron",
             {
               "type": "minecraft:enchant_randomly",
-              "options": "minecraft:fire_aspect"
+              "options": "minecraft:flame"
             }
           ],
           "name": "minecraft:iron_sword",

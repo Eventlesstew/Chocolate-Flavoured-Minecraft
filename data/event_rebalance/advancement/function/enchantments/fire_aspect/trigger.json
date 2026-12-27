@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "minecraft:illusioner": {
+        "conditions": {
+            "damage": {
+                "type": {
+                    "tags": [
+                        {
+                            "id": "#minecraft:is_fire",
+                            "expected": true
+                        }
+                    ]
+                }
+            }
+        },
+      "trigger": "minecraft:entity_hurt_player"
+    }
+  },
+  "requirements": [
+    [
+      "minecraft:illusioner"
+    ]
+  ],
+  "rewards": {
+    "function": "event_rebalance:enchantments/fire_aspect/triggers"
+  },
+  "sends_telemetry_event": true
+}

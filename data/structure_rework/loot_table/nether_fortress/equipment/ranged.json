@@ -53,7 +53,7 @@
           "modifier": {
             "type": "minecraft:set_enchantments",
             "enchantments": {
-              "minecraft:fire_aspect": 1
+              "minecraft:flame": 1
             }
           },
           "name": "minecraft:bow"

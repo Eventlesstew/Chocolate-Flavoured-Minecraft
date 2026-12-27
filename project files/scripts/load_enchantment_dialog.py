@@ -121,7 +121,6 @@ for enchant_n, enchant in enumerate(enchant_list):
             }
         elif enchant in enchants_hover or enchant in enchants_hover_end:
             enchant_dialog["body"][1]["contents"]["extra"] = [
-                " ",
                 {
                     "translate": "dialog.enchant." + enchant + ".description.category",
                     "hover_event": {
@@ -133,7 +132,6 @@ for enchant_n, enchant in enumerate(enchant_list):
                 },
             ]
             if enchant in enchants_hover:
-                enchant_dialog["body"][1]["contents"]["extra"].append(" ")
                 enchant_dialog["body"][1]["contents"]["extra"].append(
                     {
                         "translate": "dialog.enchant."

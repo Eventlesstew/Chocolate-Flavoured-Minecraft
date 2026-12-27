@@ -4,6 +4,26 @@
     "translate": "enchantment.minecraft.flame"
   },
   "effects": {
+    "minecraft:post_attack": [
+      {
+        "affected": "victim",
+        "effect": {
+          "type": "minecraft:ignite",
+          "duration": {
+            "type": "minecraft:linear",
+            "base": 5.0,
+            "per_level_above_first": 0.0
+          }
+        },
+        "enchanted": "attacker",
+        "requirements": {
+          "type": "minecraft:damage_source_properties",
+          "predicate": {
+            "is_direct": true
+          }
+        }
+      }
+    ],
     "minecraft:projectile_spawned": [
       {
         "effect": {
@@ -14,17 +34,17 @@
     ]
   },
   "max_cost": {
-    "base": 50,
-    "per_level_above_first": 0
+    "base": 60,
+    "per_level_above_first": 20
   },
   "max_level": 1,
   "min_cost": {
-    "base": 20,
-    "per_level_above_first": 0
+    "base": 10,
+    "per_level_above_first": 20
   },
   "slots": [
     "mainhand"
   ],
-  "supported_items": "#minecraft:enchantable/bow",
+  "supported_items": "#event_rebalance:enchantable/any_weapon",
   "weight": 2
 }

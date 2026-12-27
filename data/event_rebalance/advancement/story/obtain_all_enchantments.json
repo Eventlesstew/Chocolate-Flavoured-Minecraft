@@ -83,6 +83,38 @@
 				]
 			}
 		},
+		"fire_aspect": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"predicates": {
+							"enchantments": [
+								{
+									"enchantments": "fire_aspect"
+								}
+							]
+						}
+					}
+				]
+			}
+		},
+		"fire_aspect_book": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"predicates": {
+							"stored_enchantments": [
+								{
+									"enchantments": "fire_aspect"
+								}
+							]
+						}
+					}
+				]
+			}
+		},
 		"bane_of_arthropods": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
@@ -563,7 +595,7 @@
 				]
 			}
 		},
-		"fire_aspect": {
+		"flame": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
 				"items": [
@@ -571,7 +603,7 @@
 						"predicates": {
 							"enchantments": [
 								{
-									"enchantments": "minecraft:fire_aspect"
+									"enchantments": "minecraft:flame"
 								}
 							]
 						}
@@ -1923,7 +1955,7 @@
 				]
 			}
 		},
-		"fire_aspect_book": {
+		"flame_book": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
 				"items": [
@@ -1931,7 +1963,7 @@
 						"predicates": {
 							"stored_enchantments": [
 								{
-									"enchantments": "minecraft:fire_aspect"
+									"enchantments": "minecraft:flame"
 								}
 							]
 						}
@@ -2403,12 +2435,12 @@
 				]
 			}
 		},
-		"fire_aspect_scroll": {
+		"flame_scroll": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
 				"items": [
 					{
-						"items": "#event_rebalance:custom_item/scroll/fire_aspect"
+						"items": "#event_rebalance:custom_item/scroll/flame"
 					}
 				]
 			}
@@ -2509,9 +2541,9 @@
 			"knockback_book"
 		],
 		[
-			"fire_aspect",
-			"fire_aspect_book",
-			"fire_aspect_scroll"
+			"flame",
+			"flame_book",
+			"flame_scroll"
 		],
 		[
 			"sweeping_edge",
@@ -2525,6 +2557,10 @@
 		[
 			"sharpness",
 			"sharpness_book"
+		],
+		[
+			"fire_aspect",
+			"fire_aspect_book"
 		],
 		[
 			"auto_repair",

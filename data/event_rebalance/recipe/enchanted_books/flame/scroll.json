@@ -1,9 +1,9 @@
 {
     "type": "crafting_shaped",
     "key": {
-        "S":"#event_rebalance:custom_item/scroll/fire_aspect",
+        "S":"#event_rebalance:custom_item/scroll/flame",
         "L":"#event_rebalance:custom_item/lode",
-        "M":"magma_cream"
+        "M":"magma_block"
     },
     "pattern": [
         "LML",

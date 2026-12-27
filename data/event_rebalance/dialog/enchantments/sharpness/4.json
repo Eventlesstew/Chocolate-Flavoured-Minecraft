@@ -39,7 +39,6 @@
             "contents": {
                 "translate": "dialog.enchant.sharpness.description.4",
                 "extra": [
-                    " ",
                     {
                         "translate": "dialog.enchant.sharpness.description.category",
                         "hover_event": {

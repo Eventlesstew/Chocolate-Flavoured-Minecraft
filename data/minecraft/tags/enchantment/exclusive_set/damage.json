@@ -4,6 +4,7 @@
     "event_rebalance:fowling",
     "minecraft:smite",
     "minecraft:impaling",
+    "fire_aspect",
     "channeling",
     "minecraft:density",
     "event_rebalance:dynamo",
@@ -13,7 +14,8 @@
     "event_rebalance:brutality",
     "event_rebalance:puncture",
     "quick_charge",
-    "bane_of_arthropods"
+    "bane_of_arthropods",
+    "sharpness"
   ],
   "replace": true
 }

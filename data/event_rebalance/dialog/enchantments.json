@@ -24,6 +24,7 @@
 
         "event_rebalance:enchantments/smite/1",
         "event_rebalance:enchantments/bane_of_arthropods/1",
+        "event_rebalance:enchantments/fire_aspect/1",
         "event_rebalance:enchantments/impaling/1",
 
         "event_rebalance:enchantments/sharpness/1",
@@ -40,7 +41,7 @@
         
         "event_rebalance:enchantments/channeling/1",
         
-        "event_rebalance:enchantments/fire_aspect/1",
+        "event_rebalance:enchantments/flame/1",
         "event_rebalance:enchantments/sweeping_edge/1",
         "event_rebalance:enchantments/rampage/1",
         "event_rebalance:enchantments/feasting/1",

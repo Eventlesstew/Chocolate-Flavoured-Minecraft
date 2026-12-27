@@ -1,0 +1,17 @@
+{
+    "type": "crafting_shapeless",
+    "group": "enchanting_book_sharpness",
+    "ingredients": [
+        "book",
+        "#event_rebalance:custom_item/lode",
+        "flint"
+    ],
+    "result": {
+        "id": "enchanted_book",
+        "components": {
+            "stored_enchantments": {
+                "sharpness": 1
+            }
+        }
+    }
+}

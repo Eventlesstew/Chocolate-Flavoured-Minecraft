@@ -109,11 +109,11 @@
         },
         {
             "label": {
-                "translate": "enchantment.minecraft.fire_aspect"
+                "translate": "enchantment.minecraft.flame"
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/fire_aspect/1"
+                "dialog": "event_rebalance:enchantments/flame/1"
             },
             "width": 100
         }

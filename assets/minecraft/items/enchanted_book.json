@@ -28,7 +28,7 @@
                 },
                 "model": {
                     "type": "model",
-                    "model": "event:item/enchanted_book/removed"
+                    "model": "event:item/enchanted_book/sharpness"
                 }
             },
             {
@@ -37,7 +37,7 @@
                 },
                 "model": {
                     "type": "model",
-                    "model": "event:item/enchanted_book/removed"
+                    "model": "event:item/enchanted_book/sharpness"
                 }
             },
             {
@@ -46,7 +46,7 @@
                 },
                 "model": {
                     "type": "model",
-                    "model": "event:item/enchanted_book/removed"
+                    "model": "event:item/enchanted_book/sharpness"
                 }
             },
             {
@@ -55,7 +55,7 @@
                 },
                 "model": {
                     "type": "model",
-                    "model": "event:item/enchanted_book/removed"
+                    "model": "event:item/enchanted_book/sharpness"
                 }
             },
             {
@@ -67,7 +67,7 @@
                     "models": [
                         {
                             "type": "model",
-                            "model": "event:item/enchanted_book/removed"
+                            "model": "event:item/enchanted_book/sharpness"
                         },
                         {
                             "type": "model",
@@ -303,14 +303,50 @@
             },
             {
                 "when": {
-                    "flame": 1
+                    "fire_aspect": 1
+                },
+                "model": {
+                    "type": "model",
+                    "model": "event:item/enchanted_book/fire_aspect"
+                }
+            },
+            {
+                "when": {
+                    "fire_aspect": 2
+                },
+                "model": {
+                    "type": "model",
+                    "model": "event:item/enchanted_book/fire_aspect"
+                }
+            },
+            {
+                "when": {
+                    "fire_aspect": 3
+                },
+                "model": {
+                    "type": "model",
+                    "model": "event:item/enchanted_book/fire_aspect"
+                }
+            },
+            {
+                "when": {
+                    "fire_aspect": 4
+                },
+                "model": {
+                    "type": "model",
+                    "model": "event:item/enchanted_book/fire_aspect"
+                }
+            },
+            {
+                "when": {
+                    "fire_aspect": 5
                 },
                 "model": {
                     "type": "composite",
                     "models": [
                         {
                             "type": "model",
-                            "model": "event:item/enchanted_book/removed"
+                            "model": "event:item/enchanted_book/fire_aspect"
                         },
                         {
                             "type": "model",
@@ -1330,14 +1366,14 @@
             },
             {
                 "when": {
-                    "fire_aspect": 1
+                    "flame": 1
                 },
                 "model": {
                     "type": "composite",
                     "models": [
                         {
                             "type": "model",
-                            "model": "event:item/enchanted_book/fire_aspect"
+                            "model": "event:item/enchanted_book/flame"
                         },
                         {
                             "type": "model",

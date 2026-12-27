@@ -39,7 +39,6 @@
             "contents": {
                 "translate": "dialog.enchant.smite.description.4",
                 "extra": [
-                    " ",
                     {
                         "translate": "dialog.enchant.smite.description.category",
                         "hover_event": {

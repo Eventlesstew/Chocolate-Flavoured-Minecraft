@@ -39,7 +39,6 @@
             "contents": {
                 "translate": "dialog.enchant.bane_of_arthropods.description.3",
                 "extra": [
-                    " ",
                     {
                         "translate": "dialog.enchant.bane_of_arthropods.description.category",
                         "hover_event": {
@@ -49,7 +48,6 @@
                             }
                         }
                     },
-                    " ",
                     {
                         "translate": "dialog.enchant.bane_of_arthropods.description.category_post"
                     }
