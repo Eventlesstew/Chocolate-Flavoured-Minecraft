@@ -77,7 +77,7 @@
     "actions": [
         {
             "label": {
-                "translate": "enchantment.minecraft.bane_of_arthropods",
+                "translate": "enchantment.minecraft.fire_aspect",
                 "extra": [
                     " ",
                     {
@@ -87,7 +87,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/bane_of_arthropods/3"
+                "dialog": "event_rebalance:enchantments/fire_aspect/3"
             },
             "width": 100
         },
