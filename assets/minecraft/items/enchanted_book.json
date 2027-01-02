@@ -1528,14 +1528,14 @@
             },
             {
                 "when": {
-                    "event_rebalance:fragility_curse": 1
+                    "event_rebalance:infestation_curse": 1
                 },
                 "model": {
                     "type": "composite",
                     "models": [
                         {
                             "type": "model",
-                            "model": "event:item/enchanted_book/fragility_curse"
+                            "model": "event:item/enchanted_book/infestation_curse"
                         },
                         {
                             "type": "model",

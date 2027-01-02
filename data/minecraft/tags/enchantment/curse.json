@@ -1,7 +1,8 @@
 {
     "values": [
         "event_rebalance:avarice_curse",
-        "event_rebalance:fragility_curse"
+        "event_rebalance:infestation_curse",
+        "event_rebalance:combustion_curse"
     ],
     "replace": false
 }

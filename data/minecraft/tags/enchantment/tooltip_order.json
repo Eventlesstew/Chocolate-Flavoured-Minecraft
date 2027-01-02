@@ -52,6 +52,7 @@
     "minecraft:feather_falling",
 
     "respiration",
+    "fire_protection",
 
     "event_rebalance:bulwark",
     "event_rebalance:aerodynamic",
@@ -81,7 +82,8 @@
     "minecraft:binding_curse",
     "minecraft:vanishing_curse",
     "event_rebalance:avarice_curse",
-    "event_rebalance:fragility_curse",
+    "event_rebalance:infestation_curse",
+    "event_rebalance:combustion_curse",
 
     "silk_touch"
   ],

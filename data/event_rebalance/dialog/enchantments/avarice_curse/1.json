@@ -66,11 +66,11 @@
         },
         {
             "label": {
-                "translate": "enchantment.event.fragility_curse"
+                "translate": "enchantment.event.infestation_curse"
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/fragility_curse/1"
+                "dialog": "event_rebalance:enchantments/infestation_curse/1"
             },
             "width": 100
         }

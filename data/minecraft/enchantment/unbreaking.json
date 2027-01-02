@@ -17,8 +17,8 @@
             },
             "numerator": {
               "type": "minecraft:linear",
-              "base": 35,
-              "per_level_above_first": 15
+              "base": 20,
+              "per_level_above_first": 20
             }
           }
         }
@@ -39,5 +39,5 @@
   ],
   "supported_items": "#minecraft:enchantable/durability",
   "exclusive_set": "#event_rebalance:exclusive_set/durability",
-  "weight": 5
+  "weight": 7
 }

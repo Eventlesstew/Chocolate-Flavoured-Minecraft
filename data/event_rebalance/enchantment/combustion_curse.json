@@ -1,0 +1,36 @@
+{
+  "anvil_cost": 0,
+  "description": {
+    "translate": "enchantment.event.infestation_curse"
+  },
+  "effects": {
+    "minecraft:post_attack": [
+      {
+        "affected": "victim",
+        "effect": {
+          "type": "minecraft:ignite",
+          "duration": 5
+        },
+        "enchanted": "victim",
+        "requirements": {
+            "type": "random_chance",
+            "chance": 0.5
+        }
+      }
+    ]
+  },
+  "max_cost": {
+    "base": 60,
+    "per_level_above_first": 20
+  },
+  "max_level": 1,
+  "min_cost": {
+    "base": 10,
+    "per_level_above_first": 20
+  },
+  "slots": [
+    "armor"
+  ],
+  "supported_items": "#event_rebalance:enchantable/any_armor",
+  "weight": 10
+}

@@ -29,6 +29,7 @@
   "slots": [
     "head"
   ],
-  "supported_items": "#minecraft:enchantable/head_armor",
-  "weight": 2
+  "primary_items": "#enchantable/head_armor",
+  "supported_items": "#event_rebalance:enchantable/head_land_armor",
+  "weight": 10
 }

@@ -45,6 +45,7 @@
         "fire_aspect",
 
         "protection",
+        "fire_protection",
         "event_rebalance:regrow",
         "event_rebalance:lightweight",
         "event_rebalance:barrier",
@@ -73,6 +74,7 @@
         "binding_curse",
         "vanishing_curse",
         "event_rebalance:avarice_curse",
-        "event_rebalance:fragility_curse"
+        "event_rebalance:infestation_curse",
+        "event_rebalance:combustion_curse"
     ]
 }

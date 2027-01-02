@@ -1,0 +1,66 @@
+{
+  "anvil_cost": 0,
+  "description": {
+    "translate": "enchantment.event.infestation_curse"
+  },
+  "effects": {
+    "minecraft:post_attack": [
+      {
+        "affected": "victim",
+        "effect": {
+          "type": "minecraft:apply_mob_effect",
+          "to_apply": "infested",
+          "max_amplifier": 1,
+          "min_amplifier": 1,
+          "max_duration": 5,
+          "min_duration": 5
+        },
+        "enchanted": "attacker"
+      },
+      {
+        "enchanted": "attacker",
+        "affected": "victim",
+        "effect": {
+            "pitch": 1,
+            "volume": 1,
+            "type": "play_sound",
+            "sound": {
+              "sound_id": "enchant.infestation_curse"
+            }
+        },
+        "requirements": {
+            "type": "inverted",
+            "term": {
+                "type": "all_of",
+                "terms": [
+                    {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "effects": {
+                            "infested": {}
+                        }
+                    }
+                    }
+                ]
+            }
+        }
+      }
+    ]
+  },
+  "max_cost": {
+    "base": 60,
+    "per_level_above_first": 20
+  },
+  "max_level": 1,
+  "min_cost": {
+    "base": 10,
+    "per_level_above_first": 20
+  },
+  "slots": [
+    "mainhand"
+  ],
+  "supported_items": "#event_rebalance:enchantable/any_weapon_or_wolf",
+  "exclusive_set": "flame",
+  "weight": 10
+}

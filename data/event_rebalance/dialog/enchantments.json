@@ -71,6 +71,7 @@
         "event_rebalance:enchantments/lightweight/1",
         
         "event_rebalance:enchantments/respiration/1",
+        "event_rebalance:enchantments/fire_protection/1",
 
         "event_rebalance:enchantments/aqua_affinity/1",
         "event_rebalance:enchantments/bulwark/1",
@@ -103,8 +104,9 @@
 
         "event_rebalance:enchantments/binding_curse/1",
         "event_rebalance:enchantments/vanishing_curse/1",
+        "event_rebalance:enchantments/combustion_curse/1",
         "event_rebalance:enchantments/avarice_curse/1",
-        "event_rebalance:enchantments/fragility_curse/1"
+        "event_rebalance:enchantments/infestation_curse/1"
     ],
     
     "pause": true,

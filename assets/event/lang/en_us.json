@@ -336,6 +336,10 @@
     "dialog.enchant.avarice_curse.description.1": "Arrows deal §cNo Damage§r unless Spectral",
     "dialog.enchant.avarice_curse.supported":"Bow and Crossbow",
 
+    "enchantment.event.combustion_curse": "Curse of Combustion",
+    "dialog.enchant.combustion_curse.description.1": "When attacked from any mob, you have a §c50% chance§r to be set on fire",
+    "dialog.enchant.combustion_curse.supported":"Any Armor",
+
     "enchantment.event.barrier": "Barrier",
     "dialog.enchant.barrier.description.1": "§e+7.5%§r Damage Reduction against Fire, Lightning, Explosions and Magic",
     "dialog.enchant.barrier.description.2": "§e+11.25%§r Damage Reduction against Fire, Lightning, Explosions and Magic",
@@ -348,6 +352,13 @@
     "dialog.enchant.barrier.description.full.4": "§e+75%§r Damage Reduction against Fire, Lightning, Explosions and Magic",
     "dialog.enchant.barrier.supported":"Standard, Horse and Nautilus Armor",
     "dialog.enchant.barrier.conflicts":"#Defensive",
+
+    "dialog.enchant.fire_protection.description.1": "Grants §e2 seconds§r of Fire Resistance when not on fire",
+    "dialog.enchant.fire_protection.description.2": "Grants §e3 seconds§r of Fire Resistance when not on fire",
+    "dialog.enchant.fire_protection.description.3": "Grants §e4 seconds§r of Fire Resistance when not on fire",
+    "dialog.enchant.fire_protection.description.4": "Grants §e5 seconds§r of Fire Resistance when not on fire",
+    "dialog.enchant.fire_protection.supported":"Helmets, Wolf and Horse Armor",
+    "dialog.enchant.fire_protection.conflicts":"Respiration",
 
     "enchantment.event.buffalo": "Buffalo",
     "dialog.enchant.buffalo.description.1": "Horse can §ebreak§r weak blocks, foilage and crops by running through them",
@@ -515,6 +526,7 @@
 
     "dialog.enchant.flame.description.1": "Attacks ignite mobs for §e5§r seconds",
     "dialog.enchant.flame.supported":"Any Weapon or Wolf Armor",
+    "dialog.enchant.flame.conflicts":"Curse of Infestation",
 
     "enchantment.event.focusing": "Focusing",
     "dialog.enchant.focusing.description.1": "§e+10§r Mining Speed and §e+1§r Block Range when standing still",
@@ -539,10 +551,6 @@
     "dialog.enchant.fowling.description.5": "§e+8§r Damage to targets in midair",
     "dialog.enchant.fowling.supported":"Ranged Weapons",
     "dialog.enchant.fowling.conflicts":"#Damage",
-
-    "enchantment.event.fragility_curse": "Curse of Fragility",
-    "dialog.enchant.fragility_curse.description.1": "§cx2§r Durability Loss",
-    "dialog.enchant.fragility_curse.supported":"Anything with Durability",
     
     "enchantment.event.frenzy": "Frenzy",
     "dialog.enchant.frenzy.description.1": "§e+10%§r Attack Speed",
@@ -583,6 +591,11 @@
     "dialog.enchant.impaling.supported":"Any Weapon",
     "dialog.enchant.impaling.conflicts":"#Damage",
     
+    "enchantment.event.infestation_curse": "Curse of Infestation",
+    "dialog.enchant.infestation_curse.description.1": "Inflicts §cInfestation§r for 5 seconds on hit",
+    "dialog.enchant.infestation_curse.supported":"Any weapon or wolf",
+    "dialog.enchant.infestation_curse.conflicts":"Flame",
+
     "dialog.enchant.infinity.description.1": "Used arrows are §enot§r consumed",
     "dialog.enchant.infinity.supported":"Bows and Crossbows",
     "dialog.enchant.infinity.conflicts":"#Durability",
@@ -731,7 +744,8 @@
     "dialog.enchant.respiration.description.1": "§e+10 Seconds§r of breathing Underwater",
     "dialog.enchant.respiration.description.2": "§e+20 Seconds§r of breathing Underwater",
     "dialog.enchant.respiration.description.3": "§e+30 Seconds§r of breathing Underwater",
-    "dialog.enchant.respiration.supported":"Helmets",
+    "dialog.enchant.respiration.supported":"Helmets, Horse and Wolf Armor",
+    "dialog.enchant.respiration.conflicts":"Fire Protection",
 
     "enchantment.event.ricochet": "Ricochet",
     "dialog.enchant.ricochet.description.1": "Projectiles ricochet off blocks §e1§r time",

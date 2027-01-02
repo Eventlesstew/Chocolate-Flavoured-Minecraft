@@ -236,4 +236,4 @@ execute if items entity @s weapon.* enchanted_book[stored_enchantments={"minecra
 execute if items entity @s weapon.* enchanted_book[stored_enchantments={"minecraft:binding_curse":1}] run dialog show @s event_rebalance:enchanted_books/binding_curse/1
 execute if items entity @s weapon.* enchanted_book[stored_enchantments={"minecraft:vanishing_curse":1}] run dialog show @s event_rebalance:enchanted_books/vanishing_curse/1
 execute if items entity @s weapon.* enchanted_book[stored_enchantments={"event_rebalance:avarice_curse":1}] run dialog show @s event_rebalance:enchanted_books/avarice_curse/1
-execute if items entity @s weapon.* enchanted_book[stored_enchantments={"event_rebalance:fragility_curse":1}] run dialog show @s event_rebalance:enchanted_books/fragility_curse/1
+execute if items entity @s weapon.* enchanted_book[stored_enchantments={"event_rebalance:infestation_curse":1}] run dialog show @s event_rebalance:enchanted_books/infestation_curse/1

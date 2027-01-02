@@ -1379,7 +1379,7 @@
 				]
 			}
 		},
-		"fragility_curse": {
+		"infestation_curse": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
 				"items": [
@@ -1387,7 +1387,7 @@
 						"predicates": {
 							"enchantments": [
 								{
-									"enchantments": "event_rebalance:fragility_curse"
+									"enchantments": "event_rebalance:infestation_curse"
 								}
 							]
 						}
@@ -1395,7 +1395,7 @@
 				]
 			}
 		},
-		"fragility_curse_book": {
+		"infestation_curse_book": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
 				"items": [
@@ -1403,7 +1403,71 @@
 						"predicates": {
 							"stored_enchantments": [
 								{
-									"enchantments": "event_rebalance:fragility_curse"
+									"enchantments": "event_rebalance:infestation_curse"
+								}
+							]
+						}
+					}
+				]
+			}
+		},
+		"combustion_curse": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"predicates": {
+							"enchantments": [
+								{
+									"enchantments": "event_rebalance:combustion_curse"
+								}
+							]
+						}
+					}
+				]
+			}
+		},
+		"combustion_curse_book": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"predicates": {
+							"stored_enchantments": [
+								{
+									"enchantments": "event_rebalance:combustion_curse"
+								}
+							]
+						}
+					}
+				]
+			}
+		},
+		"fire_protection": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"predicates": {
+							"enchantments": [
+								{
+									"enchantments": "fire_protection"
+								}
+							]
+						}
+					}
+				]
+			}
+		},
+		"fire_protection_book": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"predicates": {
+							"stored_enchantments": [
+								{
+									"enchantments": "fire_protection"
 								}
 							]
 						}
@@ -2709,6 +2773,10 @@
 			"eternity_book"
 		],
 		[
+			"fire_protection",
+			"fire_protection_book"
+		],
+		[
 			"galloping",
 			"galloping_book"
 		],
@@ -2733,8 +2801,12 @@
 			"fowling_book"
 		],
 		[
-			"fragility_curse",
-			"fragility_curse_book"
+			"infestation_curse",
+			"infestation_curse_book"
+		],
+		[
+			"combustion_curse",
+			"combustion_curse_book"
 		],
 		[
 			"frenzy",

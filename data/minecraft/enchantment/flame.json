@@ -28,7 +28,7 @@
         "affected": "victim",
         "effect": {
             "pitch": 1,
-            "volume": 1,
+            "volume": 0.5,
             "type": "play_sound",
             "sound": {
               "sound_id": "enchant.flame"
@@ -43,16 +43,6 @@
               "predicate": {
                 "flags": {
                   "is_on_fire": true
-                }
-              }
-            },
-            {
-              "type": "inverted",
-              "term": {
-                "type": "entity_properties",
-                "entity": "attacker",
-                "predicate": {
-                  "nbt": "{Tags:['balance.flat_damage_enchantment_cooldown']}"
                 }
               }
             }
@@ -81,6 +71,7 @@
   "slots": [
     "mainhand"
   ],
+  "exclusive_set": "event_rebalance:infestation_curse",
   "supported_items": "#event_rebalance:enchantable/any_weapon_or_wolf",
   "weight": 2
 }
